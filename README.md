@@ -1,8 +1,8 @@
 👋 Hi, I’m @nestoram29
 
-University of North Texas MSCS graduate
+University of North Texas MS Computer Science graduate
 
-University of Arizona MSDC graduate
+University of Arizona MS Data Science graduate
 
 Currently living and working in Plano, TX
 
